@@ -1,0 +1,29 @@
+=== INFORMACION GENERAL ===
+Objeto: Explorar el uso de la herramienta iReports y revisión de optimización de vistas de saldos de actividades.
+Fecha: 28/11/2025
+Lugar: Microsoft Teams
+Dependencia: Gestión Local
+Hora de inicio: 14:00
+Hora de finalización: 14:26
+Modalidad: Mixta
+
+=== DESARROLLO ===
+[cite_start]El ingeniero Luis Alejandro Vargas Ruiz presentó la optimización realizada a la consulta de saldos, mencionando la creación de una nueva tabla denominada **SGSTG saldo CDPRP proyecto** [cite: 1] [cite_start]que suma los datos de dos vistas preexistentes: **vista saldo CDP proyecto cero uno** y **vista saldo RP proyecto**[cite: 4, 3, 2]. [cite_start]El objetivo de esta optimización es reducir el tiempo de generación de estas vistas, que actualmente son lentas, para mejorar la experiencia de los usuarios[cite: 4].
+
+[cite_start]Se explicó que la nueva tabla actúa como una vista materializada que se actualizará automáticamente cada seis horas[cite: 6]. [cite_start]Estas vistas son cruciales ya que se utilizan para generar la información del formato en Excel[cite: 9, 8, 7].
+
+Posteriormente, la discusión se centró en la herramienta **iReports**. [cite_start]Luis Alejandro Vargas Ruiz confirmó que el compañero conoce iReports [cite: 19] [cite_start]y señaló que es una herramienta sencilla de usar, con tutoriales disponibles en internet para aprender a utilizarla[cite: 22]. [cite_start]Se aclaró que para ver los reportes en producción es necesario autenticarse previamente en Cipse[cite: 14, 12]. [cite_start]El ingeniero Vargas Ruiz indicó que ha entregado suficiente información para que el equipo pueda analizarla, conectarse a la base de datos de pruebas e iniciar los ajustes necesarios[cite: 26].
+
+[cite_start]Finalmente, Hada Natalia Angel Cruz transmitió un mensaje del ingeniero Fredy, quien había enviado un correo pendiente de una reunión pasada[cite: 31, 29]. [cite_start]El ingeniero Vargas Ruiz confirmó la recepción del correo y se comprometió a revisarlo[cite: 37, 30].
+
+Conclusiones:
+1. [cite_start]Se implementó la nueva tabla **SGSTG saldo CDPRP proyecto** como vista materializada, la cual consolidará la información de saldo de CDP y RP para mejorar el rendimiento de la consulta[cite: 1, 4].
+2. [cite_start]La vista materializada se actualizará con una frecuencia de cada seis horas[cite: 6].
+3. [cite_start]El equipo tiene la información necesaria para comenzar los ajustes con iReports en el ambiente de pruebas[cite: 26].
+4. [cite_start]Es necesario loguearse en Cipse para poder acceder a los reportes en el ambiente de producción[cite: 12, 14].
+
+=== COMPROMISOS ===
+# Formato: Actividad | Responsable | Fecha
+Revisar el correo electrónico enviado por el Ingeniero Fredy con asuntos pendientes de una reunión pasada | Luis Alejandro Vargas Ruiz | Por definir
+Analizar la información entregada, conectarse a la base de datos de prueba e iniciar los ajustes en la herramienta iReports | Equipo de Hada Natalia Angel Cruz | Por definir
+Informar al Ingeniero Vargas Ruiz sobre los avances en los ajustes y revisión de optimización de consultas | Equipo de Hada Natalia Angel Cruz | Por definir
